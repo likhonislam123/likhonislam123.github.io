@@ -799,41 +799,34 @@
         .name-rule::after { display: none; }
       }
     
-      /* ---------- GALAXY AI + Premium (matches site system) ---------- */
-      .gx-card{position:relative;overflow:hidden;border-radius:24px;padding:40px 32px;color:#F3F5FC;background:radial-gradient(640px 320px at 18% -80px,rgba(100,140,255,.42),transparent 65%),radial-gradient(520px 280px at 92% 112%,rgba(167,139,250,.32),transparent 65%),linear-gradient(160deg,#111A2E,#0B1020 72%);border:1px solid rgba(117,221,245,.26);box-shadow:var(--shadow)}
-      .gx-grid{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center}
-      .gx-orb{position:relative;width:190px;height:190px;margin:0 auto}
+      /* ---------- GALAXY AI compact premium box ---------- */
+      .gx-card{position:relative;overflow:hidden;border-radius:24px;padding:26px 24px;color:#F3F5FC;background:radial-gradient(520px 260px at 15% -70px,rgba(100,140,255,.42),transparent 65%),radial-gradient(440px 240px at 95% 115%,rgba(167,139,250,.34),transparent 65%),linear-gradient(160deg,#111A2E,#0B1020 72%);border:1px solid rgba(117,221,245,.28);box-shadow:var(--shadow)}
+      .gx-head{display:flex;gap:18px;align-items:center}
+      .gx-orb{position:relative;flex:0 0 auto;width:92px;height:92px;margin:4px}
       .gx-orb .ring{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(117,221,245,.5);transform:rotate(-18deg) scaleY(.42)}
-      .gx-orb .ball{position:absolute;inset:24px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#BFEFFF 0,#75DDF5 22%,#648CFF 52%,#7C4DFF 82%,#2A1B6B 100%);box-shadow:0 0 52px rgba(100,140,255,.8),inset -16px -20px 38px rgba(10,8,50,.55),inset 12px 14px 26px rgba(255,255,255,.32)}
-      .gx-orb .star{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 12px #75DDF5}
-      .gx-eyebrow{margin:0 0 8px;letter-spacing:.3em;font-size:.76rem;font-weight:700;color:#75DDF5}
-      .gx-title{margin:0 0 12px;font-family:"Bricolage Grotesque","Hind Siliguri",sans-serif;font-size:clamp(2.1rem,6vw,3.2rem);line-height:1.05;letter-spacing:-.01em;background:linear-gradient(92deg,#fff,#75DDF5 48%,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent}
-      .gx-title .ver{font-size:.42em;vertical-align:.55em;letter-spacing:.06em}
-      .gx-lede{margin:0 0 20px;max-width:580px;color:#A6B0C3;line-height:1.65}
-      .gx-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
-      .gx-chips li{padding:7px 14px;border-radius:999px;font-size:.92rem;font-weight:600;background:rgba(100,140,255,.13);border:1px solid rgba(117,221,245,.32)}
-      .gx-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-      .gx-btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:12px 28px;border-radius:999px;font-family:inherit;font-weight:800;font-size:1rem;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
-      .gx-btn:active{transform:scale(.98)}
-      .gx-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-      .gx-btn-primary{color:#fff;border:1px solid transparent;background:linear-gradient(135deg,#648CFF,#7C4DFF);box-shadow:0 14px 32px -12px rgba(100,140,255,.9)}
+      .gx-orb .ball{position:absolute;inset:12px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#BFEFFF 0,#75DDF5 22%,#648CFF 52%,#7C4DFF 82%,#2A1B6B 100%);box-shadow:0 0 34px rgba(100,140,255,.8),inset -10px -12px 24px rgba(10,8,50,.55),inset 8px 9px 18px rgba(255,255,255,.32)}
+      .gx-orb .star{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 10px #75DDF5}
+      .gx-eyebrow{margin:0 0 4px;letter-spacing:.28em;font-size:.7rem;font-weight:700;color:#75DDF5}
+      .gx-title{margin:0 0 6px;font-family:"Bricolage Grotesque","Hind Siliguri",sans-serif;font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.05;background:linear-gradient(92deg,#fff,#75DDF5 48%,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent}
+      .gx-title .ver{font-size:.45em;vertical-align:.5em}
+      .gx-lede{margin:0;color:#A6B0C3;line-height:1.55;font-size:.96rem}
+      .gx-chips{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0 14px;padding:0;list-style:none}
+      .gx-chips li{padding:6px 12px;border-radius:999px;font-size:.86rem;font-weight:600;background:rgba(100,140,255,.13);border:1px solid rgba(117,221,245,.32)}
+      .gx-plans{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:0 0 12px}
+      .gx-plan{border-radius:15px;padding:12px 8px;text-align:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14)}
+      .gx-plan h3{margin:0;font-size:.88rem}
+      .gx-plan .price{margin:5px 0 3px;font-family:"Bricolage Grotesque",sans-serif;font-size:1.25rem;font-weight:800;line-height:1}
+      .gx-plan p{margin:0;color:#A6B0C3;font-size:.78rem;line-height:1.45}
+      .gx-plan.basic{border-color:rgba(100,140,255,.5)} .gx-plan.basic h3{color:#75DDF5}
+      .gx-plan.pro{background:linear-gradient(165deg,rgba(124,77,255,.36),rgba(100,140,255,.15));border:2px solid #A78BFA} .gx-plan.pro h3{color:#D6C6FF}
+      .gx-plan.top{border-color:rgba(242,192,120,.55)} .gx-plan.top h3{color:#F2C078}
+      .gx-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+      .gx-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 22px;border-radius:999px;font-family:inherit;font-weight:800;font-size:.96rem;text-decoration:none;cursor:pointer;transition:transform .15s ease}
+      .gx-btn:active{transform:scale(.98)} .gx-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+      .gx-btn-primary{color:#fff;border:1px solid transparent;background:linear-gradient(135deg,#648CFF,#7C4DFF);box-shadow:0 12px 28px -12px rgba(100,140,255,.9)}
       .gx-btn-ghost{color:#75DDF5;background:rgba(117,221,245,.08);border:2px solid rgba(117,221,245,.55)}
-      .gx-note{margin:16px 0 0;font-size:.88rem;color:#8B97B3}
-      .gx-premium{background:radial-gradient(560px 280px at 50% -90px,rgba(167,139,250,.38),transparent 65%),linear-gradient(160deg,#171238,#0B1020 74%);border-color:rgba(167,139,250,.34);text-align:center}
-      .gx-premium .gx-eyebrow{color:#A78BFA}
-      .gx-premium .gx-lede{margin-left:auto;margin-right:auto}
-      .gx-plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 24px;text-align:center}
-      .gx-plan{position:relative;border-radius:20px;padding:24px 16px 20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14)}
-      .gx-plan h3{margin:0;font-size:1rem}
-      .gx-plan .price{margin:10px 0 12px;font-family:"Bricolage Grotesque",sans-serif;font-size:1.9rem;font-weight:800;line-height:1}
-      .gx-plan ul{margin:0;padding:0;list-style:none;color:#A6B0C3;font-size:.92rem;line-height:1.75}
-      .gx-plan.basic{background:rgba(100,140,255,.1);border-color:rgba(100,140,255,.45)} .gx-plan.basic h3{color:#75DDF5}
-      .gx-plan.pro{background:linear-gradient(165deg,rgba(124,77,255,.34),rgba(100,140,255,.14));border:2px solid #A78BFA;box-shadow:0 18px 42px -18px rgba(167,139,250,.85)} .gx-plan.pro h3{color:#D6C6FF} .gx-plan.pro ul{color:#C9D2E8}
-      .gx-plan .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);padding:4px 14px;border-radius:999px;background:linear-gradient(135deg,#648CFF,#7C4DFF);font-size:.72rem;font-weight:800;letter-spacing:.05em;white-space:nowrap}
-      .gx-plan.top{background:rgba(242,192,120,.09);border-color:rgba(242,192,120,.5)} .gx-plan.top h3{color:#F2C078}
-      .gx-pay{margin:0 auto 22px;max-width:580px;color:#A6B0C3;line-height:1.65;font-size:.96rem}
-      @media (max-width:760px){.gx-grid{grid-template-columns:1fr;gap:24px;text-align:center}.gx-lede{margin-left:auto;margin-right:auto}.gx-chips,.gx-actions{justify-content:center}.gx-orb{width:150px;height:150px}.gx-plans{grid-template-columns:repeat(2,1fr)}}
-      @media (max-width:430px){.gx-card{padding:32px 20px}.gx-plans{grid-template-columns:1fr}.gx-btn{width:100%;justify-content:center}}
+      .gx-note{margin:12px 0 0;font-size:.84rem;color:#8B97B3;line-height:1.55}
+      @media (max-width:560px){.gx-card{padding:22px 18px}.gx-head{gap:14px}.gx-orb{width:74px;height:74px}.gx-plans{grid-template-columns:repeat(2,1fr)}.gx-btn{flex:1 1 100%}}
     </style>
     <script>document.documentElement.classList.add('js');</script>
   </head>
@@ -896,23 +889,29 @@
       </header>
 
 
-      <!-- GALAXY AI v5.2: Likhon's own AI app -->
+      <!-- GALAXY AI v5.2: one compact premium box with all details -->
       <section id="galaxy-ai" class="reveal" aria-labelledby="galaxy-h">
         <div class="gx-card">
-          <div class="gx-grid">
-            <div class="gx-orb" aria-hidden="true"><span class="ring"></span><span class="ball"></span><span class="star" style="top:10px;right:26px;width:7px;height:7px"></span><span class="star" style="bottom:24px;left:8px;width:5px;height:5px;background:#A78BFA"></span></div>
+          <div class="gx-head">
+            <div class="gx-orb" aria-hidden="true"><span class="ring"></span><span class="ball"></span><span class="star" style="top:4px;right:12px;width:6px;height:6px"></span><span class="star" style="bottom:10px;left:3px;width:4px;height:4px;background:#A78BFA"></span></div>
             <div>
               <p class="gx-eyebrow">MY OWN AI APP</p>
               <h2 class="gx-title" id="galaxy-h">GALAXY AI <span class="ver">v5.2</span></h2>
-              <p class="gx-lede">Chat in Bangla, Banglish or English, create premium AI images, analyze photos with Vision AI, and research the web with real sources — my own AI platform, built by me.</p>
-              <ul class="gx-chips"><li>💬 Smart Chat</li><li>🎨 HD Image Studio</li><li>👁️ Vision AI</li><li>🔎 Web Research</li></ul>
-              <div class="gx-actions">
-                <a class="gx-btn gx-btn-primary" href="https://galaxy-ai-sigma.vercel.app" target="_blank" rel="noopener">🚀 Open GALAXY AI</a>
-                <button type="button" class="gx-btn gx-btn-ghost" id="galaxy-apk-btn">⬇️ Download GALAXY AI APK</button>
-              </div>
-              <p class="gx-note">Free to start &middot; Android APK v5.2 &middot; Works on phone &amp; computer</p>
+              <p class="gx-lede">Chat in Bangla, Banglish or English, create premium AI images, analyze photos, and research the web with real sources — built by me.</p>
             </div>
           </div>
+          <ul class="gx-chips"><li>💬 Smart Chat</li><li>🎨 HD Image Studio</li><li>👁️ Vision AI</li><li>🔎 Web Research</li></ul>
+          <div class="gx-plans" aria-label="GALAXY AI Premium plans">
+            <div class="gx-plan"><h3>Free</h3><p class="price">৳0</p><p>30/day</p></div>
+            <div class="gx-plan basic"><h3>Basic</h3><p class="price">৳149</p><p>150/day</p></div>
+            <div class="gx-plan pro"><h3>⭐ Pro</h3><p class="price">৳299</p><p>500/day</p></div>
+            <div class="gx-plan top"><h3>👑 Premium</h3><p class="price">৳699</p><p>2000/day</p></div>
+          </div>
+          <div class="gx-actions">
+            <a class="gx-btn gx-btn-primary" href="https://galaxy-ai-sigma.vercel.app" target="_blank" rel="noopener">🚀 Open GALAXY AI</a>
+            <button type="button" class="gx-btn gx-btn-ghost" id="galaxy-apk-btn">⬇️ Download APK v5.2</button>
+          </div>
+          <p class="gx-note">Free to start · Works on phone &amp; computer · Premium: pay by bKash/Nagad inside the app, submit Transaction ID, activates after owner approval.</p>
         </div>
         <script>
         document.getElementById('galaxy-apk-btn').addEventListener('click', async function(){
@@ -928,24 +927,6 @@
           setTimeout(function(){btn.disabled=false; if(btn.textContent.indexOf('Downloaded')<0) btn.textContent=old;},3000);
         });
         </script>
-      </section>
-
-
-      <!-- GALAXY AI Premium plans -->
-      <section id="galaxy-premium" class="reveal" aria-labelledby="premium-h">
-        <div class="gx-card gx-premium">
-          <p class="gx-eyebrow">👑 GALAXY AI PREMIUM</p>
-          <h2 class="gx-title" id="premium-h" style="font-size:clamp(1.8rem,5vw,2.5rem)">Choose Your Plan</h2>
-          <p class="gx-lede">More messages, more images, more power every day. Pay easily with bKash or Nagad inside the app.</p>
-          <div class="gx-plans">
-            <div class="gx-plan"><h3>Free</h3><p class="price">৳0</p><ul><li>30 messages/day</li><li>Chat &amp; images</li><li>Vision &amp; research</li></ul></div>
-            <div class="gx-plan basic"><h3>Basic</h3><p class="price">৳149</p><ul><li>150 messages/day</li><li>More images</li><li>Priority speed</li></ul></div>
-            <div class="gx-plan pro"><span class="tag">⭐ POPULAR</span><h3>Pro</h3><p class="price">৳299</p><ul><li>500 messages/day</li><li>HD image studio</li><li>Fastest replies</li></ul></div>
-            <div class="gx-plan top"><h3>👑 Premium</h3><p class="price">৳699</p><ul><li>2000 messages/day</li><li>Everything unlocked</li><li>Best experience</li></ul></div>
-          </div>
-          <p class="gx-pay">💳 Payment: bKash / Nagad Send Money inside GALAXY AI — submit your Transaction ID in the app and your plan activates after owner approval. No payment is taken on this website.</p>
-          <a class="gx-btn gx-btn-primary" href="https://galaxy-ai-sigma.vercel.app" target="_blank" rel="noopener" style="background:linear-gradient(135deg,#7C4DFF,#B04DFF)">👑 Get Premium in GALAXY AI</a>
-        </div>
       </section>
 
       <!-- About Me: text only, no photo -->
