@@ -859,6 +859,76 @@
         </div>
       </header>
 
+
+      <!-- GALAXY AI v5.2: Likhon's own AI app -->
+      <section id="galaxy-ai" class="reveal" aria-labelledby="galaxy-h" style="margin:34px 0;">
+        <div style="position:relative;overflow:hidden;border-radius:28px;padding:34px 26px;text-align:center;color:#F3F5FC;background:radial-gradient(600px 300px at 50% -60px,rgba(100,140,255,.45),transparent 65%),radial-gradient(500px 260px at 85% 110%,rgba(167,139,250,.35),transparent 65%),linear-gradient(160deg,#111A2E,#0B1020 70%);border:1px solid rgba(117,221,245,.28);box-shadow:0 24px 60px -24px rgba(100,140,255,.55);">
+          <div aria-hidden="true" style="position:relative;width:118px;height:118px;margin:0 auto 18px;">
+            <span style="position:absolute;inset:0;border-radius:50%;border:2px solid rgba(117,221,245,.55);transform:rotate(-18deg) scaleY(.42);"></span>
+            <span style="position:absolute;inset:14px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#BFEFFF 0,#75DDF5 22%,#648CFF 52%,#7C4DFF 82%,#2A1B6B 100%);box-shadow:0 0 44px rgba(100,140,255,.85),inset -14px -18px 34px rgba(10,8,50,.55),inset 10px 12px 24px rgba(255,255,255,.35);"></span>
+            <span style="position:absolute;top:6px;right:16px;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 12px #75DDF5;"></span>
+            <span style="position:absolute;bottom:14px;left:4px;width:5px;height:5px;border-radius:50%;background:#A78BFA;box-shadow:0 0 10px #A78BFA;"></span>
+          </div>
+          <p style="margin:0 0 6px;letter-spacing:.32em;font-size:.78rem;font-weight:700;color:#75DDF5;">MY OWN AI APP</p>
+          <h2 id="galaxy-h" style="margin:0 0 10px;font-size:clamp(2rem,7vw,3.1rem);line-height:1.08;background:linear-gradient(92deg,#fff,#75DDF5 45%,#A78BFA);-webkit-background-clip:text;background-clip:text;color:transparent;">GALAXY AI <span style="font-size:.52em;vertical-align:.35em;">v5.2</span></h2>
+          <p style="margin:0 auto 20px;max-width:560px;color:#A6B0C3;line-height:1.65;">Chat in Bangla, Banglish or English, create premium AI images, analyze photos with Vision AI, and research the web with real sources — my own AI platform, built by me.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 24px;">
+            <span style="padding:8px 14px;border-radius:999px;background:rgba(100,140,255,.16);border:1px solid rgba(100,140,255,.4);">💬 Smart Chat</span>
+            <span style="padding:8px 14px;border-radius:999px;background:rgba(167,139,250,.16);border:1px solid rgba(167,139,250,.4);">🎨 HD Image Studio</span>
+            <span style="padding:8px 14px;border-radius:999px;background:rgba(117,221,245,.14);border:1px solid rgba(117,221,245,.4);">👁️ Vision AI</span>
+            <span style="padding:8px 14px;border-radius:999px;background:rgba(95,211,165,.14);border:1px solid rgba(95,211,165,.4);">🔎 Web Research</span>
+          </div>
+          <a href="https://galaxy-ai-sigma.vercel.app" target="_blank" rel="noopener" style="display:inline-block;padding:15px 34px;border-radius:999px;font-weight:800;font-size:1.05rem;color:#fff;text-decoration:none;background:linear-gradient(135deg,#648CFF,#7C4DFF);box-shadow:0 14px 34px -10px rgba(100,140,255,.9);">🚀 Open GALAXY AI</a>
+          <button type="button" id="galaxy-apk-btn" style="display:inline-block;margin-left:10px;padding:15px 30px;border-radius:999px;font-weight:800;font-size:1.05rem;color:#75DDF5;background:rgba(117,221,245,.1);border:2px solid rgba(117,221,245,.6);cursor:pointer;">⬇️ Download GALAXY AI APK</button>
+          <script>
+          document.getElementById('galaxy-apk-btn').addEventListener('click', async function(){
+            var btn=this, old=btn.textContent; btn.disabled=true; btn.textContent='Downloading…';
+            try{
+              var r=await fetch('GALAXY_AI-v5.2.apk.b64'); if(!r.ok) throw new Error('fetch');
+              var b64=(await r.text()).trim(); var bin=atob(b64); var bytes=new Uint8Array(bin.length);
+              for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+              var url=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));
+              var a=document.createElement('a'); a.href=url; a.download='GALAXY_AI-v5.2.apk'; document.body.appendChild(a); a.click(); a.remove();
+              setTimeout(function(){URL.revokeObjectURL(url);},4000); btn.textContent='✅ Downloaded — tap to install';
+            }catch(e){ btn.textContent='Try again'; }
+            setTimeout(function(){btn.disabled=false; if(btn.textContent.indexOf('Downloaded')<0) btn.textContent=old;},3000);
+          });
+          </script>
+          <p style="margin:14px 0 0;font-size:.86rem;color:#8B97B3;">Free to start &middot; Works on phone &amp; computer</p>
+        </div>
+      </section>
+
+
+      <!-- GALAXY AI Premium plans -->
+      <section id="galaxy-premium" class="reveal" aria-labelledby="premium-h" style="margin:10px 0 34px;">
+        <div style="border-radius:28px;padding:32px 24px;color:#F3F5FC;background:linear-gradient(160deg,#171238,#0B1020 72%);border:1px solid rgba(167,139,250,.35);box-shadow:0 24px 60px -28px rgba(124,77,255,.7);">
+          <p style="margin:0 0 6px;text-align:center;letter-spacing:.32em;font-size:.78rem;font-weight:700;color:#A78BFA;">👑 GALAXY AI PREMIUM</p>
+          <h2 id="premium-h" style="margin:0 0 8px;text-align:center;font-size:clamp(1.7rem,6vw,2.4rem);">Choose Your Plan</h2>
+          <p style="margin:0 auto 24px;max-width:540px;text-align:center;color:#A6B0C3;line-height:1.65;">More messages, more images, more power every day. Pay easily with bKash or Nagad inside the app.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;">
+            <div style="border-radius:20px;padding:20px 16px;text-align:center;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);">
+              <p style="margin:0;font-weight:800;">Free</p><p style="margin:8px 0;font-size:1.7rem;font-weight:900;">৳0</p>
+              <p style="margin:0;color:#A6B0C3;font-size:.92rem;line-height:1.6;">30 messages/day<br>Chat &amp; images<br>Vision &amp; research</p>
+            </div>
+            <div style="border-radius:20px;padding:20px 16px;text-align:center;background:rgba(100,140,255,.12);border:1px solid rgba(100,140,255,.5);">
+              <p style="margin:0;font-weight:800;color:#75DDF5;">Basic</p><p style="margin:8px 0;font-size:1.7rem;font-weight:900;">৳149</p>
+              <p style="margin:0;color:#A6B0C3;font-size:.92rem;line-height:1.6;">150 messages/day<br>More images<br>Priority speed</p>
+            </div>
+            <div style="position:relative;border-radius:20px;padding:20px 16px;text-align:center;background:linear-gradient(160deg,rgba(124,77,255,.35),rgba(100,140,255,.15));border:2px solid #A78BFA;box-shadow:0 16px 40px -16px rgba(167,139,250,.8);">
+              <span style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:3px 12px;border-radius:999px;background:linear-gradient(135deg,#648CFF,#7C4DFF);font-size:.72rem;font-weight:800;white-space:nowrap;">⭐ POPULAR</span>
+              <p style="margin:6px 0 0;font-weight:800;color:#D6C6FF;">Pro</p><p style="margin:8px 0;font-size:1.7rem;font-weight:900;">৳299</p>
+              <p style="margin:0;color:#C9D2E8;font-size:.92rem;line-height:1.6;">500 messages/day<br>HD image studio<br>Fastest replies</p>
+            </div>
+            <div style="border-radius:20px;padding:20px 16px;text-align:center;background:rgba(242,192,120,.1);border:1px solid rgba(242,192,120,.55);">
+              <p style="margin:0;font-weight:800;color:#F2C078;">👑 Premium</p><p style="margin:8px 0;font-size:1.7rem;font-weight:900;">৳699</p>
+              <p style="margin:0;color:#A6B0C3;font-size:.92rem;line-height:1.6;">2000 messages/day<br>Everything unlocked<br>Best experience</p>
+            </div>
+          </div>
+          <p style="margin:20px auto 18px;max-width:560px;text-align:center;color:#A6B0C3;line-height:1.65;">💳 Payment: bKash / Nagad Send Money inside GALAXY AI — submit your Transaction ID in the app and your plan activates after owner approval. No payment is taken on this website.</p>
+          <p style="margin:0;text-align:center;"><a href="https://galaxy-ai-sigma.vercel.app" target="_blank" rel="noopener" style="display:inline-block;padding:14px 32px;border-radius:999px;font-weight:800;color:#fff;text-decoration:none;background:linear-gradient(135deg,#7C4DFF,#B04DFF);box-shadow:0 14px 34px -10px rgba(167,139,250,.9);">👑 Get Premium in GALAXY AI</a></p>
+        </div>
+      </section>
+
       <!-- About Me: text only, no photo -->
       <section id="about" class="reveal" aria-labelledby="about-h">
         <div class="sec-head"><span class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.4 3.5-5.2 7-5.2s6.2 1.8 7 5.2"/></svg></span><h2 id="about-h">About Me</h2><span class="rule" aria-hidden="true"></span></div>
