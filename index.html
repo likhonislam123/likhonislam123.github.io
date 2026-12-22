@@ -889,14 +889,14 @@
       </header>
 
 
-      <!-- GALAXY AI v5.2: one compact premium box with all details -->
+      <!-- GALAXY AI v5.8: one compact premium box with all details -->
       <section id="galaxy-ai" class="reveal" aria-labelledby="galaxy-h">
         <div class="gx-card">
           <div class="gx-head">
             <div class="gx-orb" aria-hidden="true"><span class="ring"></span><span class="ball"></span><span class="star" style="top:4px;right:12px;width:6px;height:6px"></span><span class="star" style="bottom:10px;left:3px;width:4px;height:4px;background:#A78BFA"></span></div>
             <div>
               <p class="gx-eyebrow">MY OWN AI APP</p>
-              <h2 class="gx-title" id="galaxy-h">GALAXY AI <span class="ver">v5.2</span></h2>
+              <h2 class="gx-title" id="galaxy-h">GALAXY AI <span class="ver">v5.8</span></h2>
               <p class="gx-lede">Chat in Bangla, Banglish or English, create premium AI images, analyze photos, and research the web with real sources — built by me.</p>
             </div>
           </div>
@@ -909,7 +909,7 @@
           </div>
           <div class="gx-actions">
             <a class="gx-btn gx-btn-primary" href="https://galaxy-ai-sigma.vercel.app" target="_blank" rel="noopener">🚀 Open GALAXY AI</a>
-            <button type="button" class="gx-btn gx-btn-ghost" id="galaxy-apk-btn">⬇️ Download APK v5.2</button>
+            <button type="button" class="gx-btn gx-btn-ghost" id="galaxy-apk-btn">⬇️ Download APK v5.8</button>
           </div>
           <p class="gx-note">Free to start · Works on phone &amp; computer · Premium: pay by bKash/Nagad inside the app, submit Transaction ID, activates after owner approval.</p>
         </div>
@@ -917,11 +917,11 @@
         document.getElementById('galaxy-apk-btn').addEventListener('click', async function(){
           var btn=this, old=btn.textContent; btn.disabled=true; btn.textContent='Downloading…';
           try{
-            var r=await fetch('GALAXY_AI-v5.2.apk.b64'); if(!r.ok) throw new Error('fetch');
+            var r=await fetch('GALAXY_AI-v5.8.apk.b64'); if(!r.ok) throw new Error('fetch');
             var bin=atob((await r.text()).trim()); var bytes=new Uint8Array(bin.length);
             for(var i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
             var url=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));
-            var a=document.createElement('a'); a.href=url; a.download='GALAXY_AI-v5.2.apk'; document.body.appendChild(a); a.click(); a.remove();
+            var a=document.createElement('a'); a.href=url; a.download='GALAXY_AI-v5.8.apk'; document.body.appendChild(a); a.click(); a.remove();
             setTimeout(function(){URL.revokeObjectURL(url);},4000); btn.textContent='✅ Downloaded — tap to install';
           }catch(e){ btn.textContent='Try again'; }
           setTimeout(function(){btn.disabled=false; if(btn.textContent.indexOf('Downloaded')<0) btn.textContent=old;},3000);
