@@ -827,6 +827,16 @@
       .gx-btn-ghost{color:#75DDF5;background:rgba(117,221,245,.08);border:2px solid rgba(117,221,245,.55)}
       .gx-note{margin:12px 0 0;font-size:.84rem;color:#8B97B3;line-height:1.55}
       @media (max-width:560px){.gx-card{padding:22px 18px}.gx-head{gap:14px}.gx-orb{width:74px;height:74px}.gx-plans{grid-template-columns:repeat(2,1fr)}.gx-btn{flex:1 1 100%}}
+
+      /* 2 apps 1 box */
+      .apps-head{text-align:center;margin-bottom:18px}.apps-head .gx-eyebrow{color:#F2C078}.apps-title{margin:0;font-family:"Bricolage Grotesque","Hind Siliguri",sans-serif;font-size:clamp(1.7rem,5vw,2.4rem);background:linear-gradient(92deg,#fff,#F2C078 45%,#75DDF5);-webkit-background-clip:text;background-clip:text;color:transparent}
+      .app-panel{border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;background:rgba(255,255,255,.04);margin-top:16px}
+      .app-panel.card-app{border-color:rgba(242,192,120,.45);background:radial-gradient(420px 200px at 85% -40px,rgba(242,192,120,.28),transparent 65%),radial-gradient(380px 200px at 5% 115%,rgba(21,171,123,.28),transparent 65%),rgba(255,255,255,.04)}
+      .fc-icon{flex:0 0 auto;width:92px;height:92px;border-radius:24px;display:grid;place-items:center;font-size:2.6rem;background:linear-gradient(145deg,#1b2340,#0b1020);border:1px solid rgba(242,192,120,.55);box-shadow:0 0 30px rgba(242,192,120,.35)}
+      .fc-title{background:linear-gradient(92deg,#fff,#F2C078 55%,#3ddc97);-webkit-background-clip:text;background-clip:text;color:transparent}
+      .gx-btn-gold{color:#231a05;border:1px solid transparent;background:linear-gradient(135deg,#ffe9b0,#f2c078 55%,#d99a35);box-shadow:0 12px 28px -12px rgba(242,192,120,.9)}
+      .gx-btn-green{color:#eafff5;background:rgba(21,171,123,.14);border:2px solid rgba(61,220,151,.55)}
+      @media(max-width:560px){.fc-icon{width:74px;height:74px;font-size:2.1rem}.app-panel{padding:18px 14px}}
     </style>
     <script>document.documentElement.classList.add('js');</script>
   </head>
@@ -889,9 +899,11 @@
       </header>
 
 
-      <!-- GALAXY AI v7.12: one compact premium box with all details -->
-      <section id="galaxy-ai" class="reveal" aria-labelledby="galaxy-h">
+      <!-- My Apps: GALAXY AI + Friendly Card Scoreboard, 2 apps 1 premium box -->
+      <section id="galaxy-ai" class="reveal" aria-labelledby="apps-h">
         <div class="gx-card">
+          <div class="apps-head"><p class="gx-eyebrow">👑 CREATED BY LIKHON</p><h2 class="apps-title" id="apps-h">My Apps</h2><p class="gx-lede">My two apps in one place — download free for Android.</p></div>
+          <div class="app-panel">
           <div class="gx-head">
             <div class="gx-orb" aria-hidden="true"><span class="ring"></span><span class="ball"></span><span class="star" style="top:4px;right:12px;width:6px;height:6px"></span><span class="star" style="bottom:10px;left:3px;width:4px;height:4px;background:#A78BFA"></span></div>
             <div>
@@ -912,8 +924,27 @@
             <button type="button" class="gx-btn gx-btn-ghost" id="galaxy-apk-btn">⬇️ Download APK v7.12</button>
           </div>
           <p class="gx-note">v7.12: premium offline screen in the app · Free to start · Works on phone &amp; computer · Premium: pay by bKash/Nagad inside the app, submit Transaction ID, activates after owner approval.</p>
+          </div>
+          <div class="app-panel card-app">
+            <div class="gx-head">
+              <div class="fc-icon" aria-hidden="true">🏆</div>
+              <div>
+                <p class="gx-eyebrow" style="color:#F2C078">MY CARD GAME APP · OFFLINE</p>
+                <h3 class="gx-title fc-title">Friendly Card Scoreboard <span class="ver">v2.7</span></h3>
+                <p class="gx-lede">Premium 2-team card scoreboard — +4 +7 +8 +13 and minus points, win % system, match history, Booyah-style victory celebration. Works fully offline.</p>
+              </div>
+            </div>
+            <ul class="gx-chips"><li>♠ Team 1 vs ♦ Team 2</li><li>📊 Win / Loss %</li><li>🏆 Victory Celebration</li><li>📴 100% Offline</li></ul>
+            <div class="gx-actions">
+              <button type="button" class="gx-btn gx-btn-gold" id="friendly-apk-btn">⬇️ Download APK v2.7</button>
+              <a class="gx-btn gx-btn-green" href="friendly-card.html">♠ Open Download Page</a>
+            </div>
+            <p class="gx-note">Free · 562 KB · Android · Install over the old version — scores &amp; history stay. 👑 Created by Likhon</p>
+          </div>
         </div>
         <script>
+        function apkDownload(id,file,name){var el=document.getElementById(id);if(!el)return;el.addEventListener('click',async function(){var btn=this,old=btn.textContent;btn.disabled=true;btn.textContent='Downloading…';try{var r=await fetch(file);if(!r.ok)throw new Error('fetch');var bin=atob((await r.text()).trim());var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var url=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.android.package-archive'}));var a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url);},4000);btn.textContent='✅ Downloaded — tap to install';}catch(e){btn.textContent='Try again';}setTimeout(function(){btn.disabled=false;if(btn.textContent.indexOf('Downloaded')<0)btn.textContent=old;},3000);});}
+        apkDownload('friendly-apk-btn','Friendly-Card-Scoreboard.apk.b64','Friendly-Card-Scoreboard.apk');
         document.getElementById('galaxy-apk-btn').addEventListener('click', async function(){
           var btn=this, old=btn.textContent; btn.disabled=true; btn.textContent='Downloading…';
           try{
